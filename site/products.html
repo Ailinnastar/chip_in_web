@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>株式会社チップイン | Product Detail</title>
+    <meta
+      name="description"
+      content="Product detail page with product range and two-column product browsing layouts."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand-mark" href="./index.html" aria-label="株式会社チップイン home">
+        <span class="brand-symbol" aria-hidden="true"></span>
+        <span>
+          <strong>CHIP IN</strong>
+          <small>Trade / Support / Equipment</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="./index.html">Home</a>
+        <a href="./services.html">Services</a>
+        <a href="./products.html" aria-current="page">Product Detail</a>
+        <a href="./contact.html">お問い合わせ</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero" aria-labelledby="products-title">
+        <div>
+          <p class="eyebrow">Product Detail</p>
+          <h1 id="products-title">製品詳細</h1>
+          <p class="hero-copy">
+            標準ラインアップを確認しながら、用途に合わせた仕様変更も検討できます。
+          </p>
+        </div>
+
+        <aside class="spec-card page-message" aria-label="Custom order message">
+          <span class="status-dot" aria-hidden="true"></span>
+          <p>ご希望の仕様に合った特注品のご相談を承ります</p>
+        </aside>
+      </section>
+
+      <section class="products" aria-labelledby="product-browser-title" data-default-view="split">
+        <div class="product-topline">
+          <div class="section-heading">
+            <p class="eyebrow">Products</p>
+            <h2 id="product-browser-title">製品ラインアップ</h2>
+          </div>
+
+          <div class="view-switch" role="group" aria-label="Product view mode">
+            <button class="view-button" type="button" data-view="grid" aria-pressed="false">
+              Grid
+            </button>
+            <button class="view-button is-active" type="button" data-view="split" aria-pressed="true">
+              Column
+            </button>
+          </div>
+        </div>
+
+        <div class="product-view product-view-grid" data-panel="grid">
+          <div class="product-grid" id="productGrid"></div>
+        </div>
+
+        <div class="product-view product-view-split is-active" data-panel="split">
+          <article class="product-detail" id="productDetail" aria-live="polite"></article>
+          <aside class="product-rail" aria-label="Product list">
+            <div class="rail-title">
+              <span>Products / Services</span>
+              <strong id="productCount">0</strong>
+            </div>
+            <div class="rail-list" id="productRail"></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>株式会社チップイン</span>
+      <span>Trade, technical services, business support, and property management.</span>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

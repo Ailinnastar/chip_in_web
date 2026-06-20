@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>株式会社チップイン | お問い合わせ</title>
+    <meta name="description" content="株式会社チップインへのお問い合わせ。" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="contact-lock">
+    <header class="site-header">
+      <a class="brand-mark" href="./index.html" aria-label="株式会社チップイン home">
+        <span class="brand-symbol" aria-hidden="true"></span>
+        <span>
+          <strong>CHIP IN</strong>
+          <small>Trade / Support / Equipment</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="./index.html">Home</a>
+        <a href="./services.html">Services</a>
+        <a href="./products.html">Product Detail</a>
+        <a href="./contact.html" aria-current="page">お問い合わせ</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero contact-hero" aria-labelledby="contact-title">
+        <div class="contact-intro">
+          <p class="eyebrow">Contact</p>
+          <h1 id="contact-title">お問い合わせ</h1>
+
+          <div class="contact-copy">
+            <p class="eyebrow">Project Inquiry</p>
+            <h2 id="contact-form-title">まずは内容をお聞かせください。</h2>
+            <p>
+              用途、設置環境、必要な機材、施工や保守の有無などをお知らせください。
+              内容に合わせて、扱い製品と対応方法をご案内します。
+            </p>
+
+            <address class="company-info">
+              <strong>株式会社チップイン</strong>
+              <span>所在地: 東京都板橋区南町6番6号</span>
+              <span>取扱: 照明・音響・映像機器、舞台設備ほか</span>
+              <span>業務: 輸出入・販売、施工・保守、取引支援ほか</span>
+              <span>営業時間: 平日 10:00-18:00</span>
+            </address>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact contact-page contact-form-section" aria-label="お問い合わせフォーム">
+        <form class="contact-form" id="contactForm">
+          <fieldset class="contact-checks">
+            <legend>関連する内容</legend>
+            <label>
+              <input type="checkbox" name="service" value="stage-equipment" />
+              <span>照明・音響・映像・舞台</span>
+            </label>
+            <label>
+              <input type="checkbox" name="service" value="goods-trade" />
+              <span>物販・輸出入</span>
+            </label>
+            <label>
+              <input type="checkbox" name="service" value="global-support" />
+              <span>翻訳・海外支援</span>
+            </label>
+            <label>
+              <input type="checkbox" name="service" value="student-support" />
+              <span>留学生支援</span>
+            </label>
+            <label>
+              <input type="checkbox" name="service" value="property" />
+              <span>不動産賃貸・管理</span>
+            </label>
+          </fieldset>
+
+          <label>
+            <span>お名前 / 会社名</span>
+            <input name="name" type="text" placeholder="例: 株式会社サンプル" />
+          </label>
+          <label>
+            <span>メールアドレス</span>
+            <input name="email" type="email" placeholder="例: name@company.co.jp" />
+          </label>
+          <label>
+            <span>ご相談内容</span>
+            <textarea name="spec" rows="5" placeholder="用途、サイズ、配光、色温度、制御方式、設置環境など"></textarea>
+          </label>
+          <button class="button primary" type="submit">内容を確認する</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
